@@ -15,8 +15,8 @@ def test_login_and_dashboard(page: Page):
     
     # Verify main layout components loaded
     expect(page.locator("text=CloudOps Intelligence")).to_be_visible(timeout=10000)
-    expect(page.locator("text=Total Waste")).to_be_visible()
-    expect(page.locator("text=Pending Approvals")).to_be_visible()
+    expect(page.locator("text=MONTHLY_WASTE")).to_be_visible()
+    expect(page.locator("text=TOTAL_FINDINGS")).to_be_visible()
     
 def test_agent_approval_flow(page: Page):
     """
